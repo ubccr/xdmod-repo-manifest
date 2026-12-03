@@ -15,6 +15,11 @@
             alias="ryanrath"
             fetch="https://github.com/ryanrath"
     />
+    <remote
+        name="gmdean"
+        alias="gmdean"
+        fetch="ssh://git@github.com/eiffel777"
+    />
     <default
         remote="ubccr"
         revision="main"
@@ -77,6 +82,14 @@
             revision="add-allocation-type"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/cloudbank"/>
+    </project>
+    <project
+        name="xdmod-kubernetes"
+        groups="kubernetes"
+        remote="gmdean"
+        revision="main"
+    >
+        <linkfile src="." dest="xdmod/open_xdmod/modules/kubernetes"/>
     </project>
     <!--
     Related Tools
