@@ -63,6 +63,8 @@
     <project
         name="xdmod-xsede"
         groups="xsede"
+        remote="gmdean"
+        revision="add-kubernetes-support"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/xsede" />
     </project>
