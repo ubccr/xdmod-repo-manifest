@@ -13,7 +13,7 @@
     <remote
         name="gmdean"
         alias="gmdean"
-        fetch="https://git@github.com/eiffel777"
+        fetch="https://github.com/eiffel777"
     />
     <default
         remote="ubccr"
